@@ -1,4 +1,4 @@
-**Functions Explained**
+##Functions Explained
 
 _setScoresOrder(order orderToArrange)_
 
